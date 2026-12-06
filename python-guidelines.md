@@ -6,18 +6,24 @@ En esta guía vamos a crear un proyecto de Python desde cero y a preparar un ent
 
 >[!NOTE]
 >En está guía vais a encontrar:
+>
 >[Comprobar que Python está instalado🐍](#1-comprobar-que-python-está-instalado-)
+>
 >[Crear el proyecto y el entorno virtual 🆕](#2-crear-el-proyecto-y-el-entorno-virtual-)
+>
 >[Activar el entorno vitual 🔋](#3-activar-el-entorno-virtual-)
+>
 >[Instala las dependencias del proyecto 🗒️](#4-instalar-dependencias-️)
+>
 >[Guarda tu proyecto en Github 👷🏻](#5-no-subir-dependencias-a-github-)
+>
 >[Desactiva el entorno ❌](#6-desactivar-el-entorno-virtual-)
 
 
 
 ### 1. Comprobar que Python está instalado 🐍
 
-Importantisimo que verifiquemos la instalación de Python antes de empezar.
+Importantísimo que verifiquemos la instalación de Python antes de empezar.
 Abre una terminal e introduce:
 
 ```bash
@@ -32,7 +38,7 @@ python --version
 
 Si ninguno de esos comandos muestra una versión, instala Python desde [python.org](https://www.python.org/downloads/) y vuelve a abrir la terminal. 
 
-[!IMPORTANT]
+> [!IMPORTANT]
 >En Windows, durante la instalación, marca la opción para añadir Python al `PATH` si aparece.
 
 ### 2. Crear el proyecto y el entorno virtual 🆕
@@ -44,7 +50,7 @@ mkdir mi_proyecto_py
 cd mi_proyecto_py
 ```
 
-[!NOTE]
+> [!NOTE]
 >También puedes abrir una terminal directamente en la carpeta que quieras usar. En Windows puedes escribir `cmd` en el explorador de archivos
 
 Desde dentro de la carpeta del proyecto, vamos a crear un entorno virtual al que llamaremos `.venv` (es el nombre por defecto que se les suele dar):
@@ -53,7 +59,7 @@ Desde dentro de la carpeta del proyecto, vamos a crear un entorno virtual al que
 py -m venv .venv
 ```
 
-[!IMPORTANTE]
+> [!IMPORTANT]
 >Si el comando `py` no está disponible pero `python --version` sí funciona, usa:
 >
 >```powershell
@@ -74,7 +80,7 @@ Dependiendo de tu terminal, tendrás que utilizar uno de estos comandos para act
 
 Sabrás que se ha activado cuendo veas `(.venv)` al principio de la línea de comandos. 
 
-[!IMPORTANT]
+>[!IMPORTANT]
 >A partir de ahora, las instalaciones con `python -m pip` se harán dentro de este entorno.
 
 ### 4. Instalar dependencias 🔧🛠️
@@ -133,5 +139,5 @@ Cuando termines de trabajar, puedes desactivar el entorno virtual con:
 deactivate
 ```
 
-[!IMPORTANT]
+>[!IMPORTANT]
 >Para volver a trabajar en el proyecto, abre una terminal en su carpeta y **repite el paso 4**. Si necesitas reconstruir el entorno, créalo de nuevo y reinstala las dependencias desde `requirements.txt`.
