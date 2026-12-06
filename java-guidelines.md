@@ -1,3 +1,6 @@
+# Basic-Guidelines-ES
+Conjunto de guias básicas y utiles para realizar labores relacionadas con la ejecución y tratamiento de código para alumnos de Ingeniería Informática del Software (y cualquier Informático novel 🙃)
+
 > [!IMPORTANT]
 > Acordaros de hacer PULL cada vez que vayáis a editar vuestro código.
 
@@ -7,9 +10,12 @@
 >[Guía de ejecución de java en consola para dummies 😁](#guía-de-ejecución-de-java-en-consola-para-dummies-)
 >
 >[Como usar GIT en consola para dummies 🦥](#como-usar-git-en-consola-para-dummies-) 
+>
 
 
 ## Guía de ejecución de java en consola para dummies 😁
+
+Esta guía está pensada para los alumnos de la asignatura de Algoritmia de la EII.
 
 ### Antes de empezar a trabajar:
 
@@ -180,4 +186,3 @@ Una vez tengamos commiteado todo lo que queremos subir, empleamos la instrucció
 > La instrucción push es muy compleja de revertir, sobretodo cuando se trabaja con más personas.
 >
 > Aseguraos siempre de pushear unicamente cuando el código realmente esté listo.
-
